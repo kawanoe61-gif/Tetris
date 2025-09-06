@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>簡単テトリス (HTML5)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>簡単テトリス</h1>
+      <p>矢印キーで移動/回転、スペースでハードドロップ</p>
+    </header>
+
+    <main class="game-wrap">
+      <section class="left">
+        <canvas id="game" width="300" height="600" aria-label="Tetris game canvas"></canvas>
+      </section>
+      <aside class="right">
+        <div class="panel">
+          <h2>スコア</h2>
+          <div class="score" id="score">0</div>
+        </div>
+        <div class="panel">
+          <h2>レベル</h2>
+          <div class="level" id="level">1</div>
+        </div>
+        <div class="panel">
+          <h2>ライン</h2>
+          <div class="lines" id="lines">0</div>
+        </div>
+        <div class="panel">
+          <h2>次のピース</h2>
+          <canvas id="next" width="120" height="120" aria-label="Next piece"></canvas>
+        </div>
+        <div class="panel">
+          <button id="btn-start" class="primary">スタート / リスタート</button>
+          <button id="btn-pause">一時停止 / 再開</button>
+        </div>
+        <div class="panel help">
+          <h2>操作</h2>
+          <ul>
+            <li>← →: 左右移動</li>
+            <li>↑: 回転</li>
+            <li>↓: ソフトドロップ</li>
+            <li>スペース: ハードドロップ</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <small>HTML5/Canvas + JavaScript 版</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
